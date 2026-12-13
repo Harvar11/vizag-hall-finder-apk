@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "buildNumber": 8,
+  "version": "0.9.0",
+  "buildNumber": 9,
   "apkUrl": "https://github.com/Harvar11/vizag-hall-finder-apk/releases/latest/download/vizag-hall-finder.apk",
-  "notes": "Added free Cloudflare Worker + KV Meal-Window Sync (backend/) so Lunch & Dinner traffic spikes are recorded automatically even when the phone is closed and shown as soon as you open the app."
+  "notes": "Added opt-in Extended Smart Clues in Settings (3-tab Setup / Smart Clues / Tools UI, offline Muhurtham calendar, legal Google News RSS public venue matcher, shared community check-ins & 3-device clustering via Cloudflare KV) plus optimized compact top bar & zoom-scaled pins."
 }
