@@ -1,11 +1,11 @@
-# Vizag Hall Finder — Android APK Download (`v0.9.0`)
+# Vizag Hall Finder — Android APK Download (`v0.10.0`)
 
 Standalone download folder (strictly separated from `mobile/` and `web/`).
 
 - **Public 1-Tap In-App Update Feed (APK-only, zero source code):**  
   https://github.com/Harvar11/vizag-hall-finder-apk/releases/latest/download/vizag-hall-finder.apk
-- **Private Source Repo Release (`v0.9.0`):**  
-  https://github.com/Harvar11/vizag-hall-finder/releases/download/v0.9.0/vizag-hall-finder.apk
+- **Private Source Repo Release (`v0.10.0`):**  
+  https://github.com/Harvar11/vizag-hall-finder/releases/download/v0.10.0/vizag-hall-finder.apk
 - **Private Repo `downloads/` Link:**  
   https://github.com/Harvar11/vizag-hall-finder/blob/main/downloads/vizag-hall-finder.apk?raw=1
 
