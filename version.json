@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "buildNumber": 6,
+  "version": "0.7.0",
+  "buildNumber": 7,
   "apkUrl": "https://github.com/Harvar11/vizag-hall-finder-apk/releases/latest/download/vizag-hall-finder.apk",
-  "notes": "Fixed MapLibre vector worker bundling (esbuild strict-mode worker bug) so the full Vizag street map renders crisply, and fixed CSS marker positioning so all 93 Vizag hall pins align accurately."
+  "notes": "Added Active vs Not Active hall & Surplus Food status lists, traffic scanning for custom saved spots, Pin Area to inspect nearby halls & traffic anywhere around Vizag, and looser Greater Vizag map pan bounds."
 }
