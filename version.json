@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "buildNumber": 7,
+  "version": "0.8.0",
+  "buildNumber": 8,
   "apkUrl": "https://github.com/Harvar11/vizag-hall-finder-apk/releases/latest/download/vizag-hall-finder.apk",
-  "notes": "Added Active vs Not Active hall & Surplus Food status lists, traffic scanning for custom saved spots, Pin Area to inspect nearby halls & traffic anywhere around Vizag, and looser Greater Vizag map pan bounds."
+  "notes": "Added free Cloudflare Worker + KV Meal-Window Sync (backend/) so Lunch & Dinner traffic spikes are recorded automatically even when the phone is closed and shown as soon as you open the app."
 }
