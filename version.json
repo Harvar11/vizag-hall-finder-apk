@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "buildNumber": 5,
+  "version": "0.6.0",
+  "buildNumber": 6,
   "apkUrl": "https://github.com/Harvar11/vizag-hall-finder-apk/releases/latest/download/vizag-hall-finder.apk",
-  "notes": "Restored full Vizag street map with automatic fallback beneath the new Google Maps UI, fixed TomTom API key validation & 401/403 error handling, and optimized SVG pins."
+  "notes": "Fixed MapLibre vector worker bundling (esbuild strict-mode worker bug) so the full Vizag street map renders crisply, and fixed CSS marker positioning so all 93 Vizag hall pins align accurately."
 }
