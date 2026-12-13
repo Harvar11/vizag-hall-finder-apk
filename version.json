@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "buildNumber": 4,
+  "version": "0.5.0",
+  "buildNumber": 5,
   "apkUrl": "https://github.com/Harvar11/vizag-hall-finder-apk/releases/latest/download/vizag-hall-finder.apk",
-  "notes": "Google Maps bottom-nav layout, interactive SVG hall pins, pulsing Blue User Beacon, Refresh Map & GPS button, search auto-focus, and 1-tap in-app native APK updater."
+  "notes": "Restored full Vizag street map with automatic fallback beneath the new Google Maps UI, fixed TomTom API key validation & 401/403 error handling, and optimized SVG pins."
 }
