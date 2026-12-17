@@ -1,6 +1,6 @@
 {
-  "version": "0.10.0",
-  "buildNumber": 10,
+  "version": "0.11.0",
+  "buildNumber": 11,
   "apkUrl": "https://github.com/Harvar11/vizag-hall-finder-apk/releases/latest/download/vizag-hall-finder.apk",
-  "notes": "Added opt-in 1-Tap Live Check Shortcuts in Settings -> Smart Clues (collapsible Check Live Clues grid for Google Maps Busyness, YouTube Uploaded Today, Smart Bookings via BookMyShow/AllEvents or Banquet Search, Snap Map & Instagram) plus interactive tappable map legend filters and category filter chips."
+  "notes": "Added opt-in Precision Tight-Radius Traffic Check (20 m / 30 m / 40 m preset in Settings -> Smart Clues) filtering vehicle speed checks & Cloud Sync triggers to immediate hall frontage and surfacing Amber clues for 10-21% light slowdowns."
 }
